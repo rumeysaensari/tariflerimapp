@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="UTF-8"?><sqlb_project><db path="/Users/rumeysaensari/Library/Containers/swift-playgrounds-dev-previews.swift-playgrounds-app.aeiictuysazrqsgqwqrpfkuhjmkt.501.Uygulamam/Data/Documents/TariflerDB.sqlite" readonly="0" foreign_keys="1" case_sensitive_like="0" temp_store="0" wal_autocheckpoint="1000" synchronous="2"/><attached/><window><main_tabs open="structure browser pragmas query" current="1"/></window><tab_structure><column_width id="0" width="300"/><column_width id="1" width="0"/><column_width id="2" width="100"/><column_width id="3" width="1881"/><column_width id="4" width="0"/><expanded_item id="0" parent="1"/><expanded_item id="1" parent="1"/><expanded_item id="2" parent="1"/><expanded_item id="3" parent="1"/></tab_structure><tab_browse><table title="TarifMalzemeleri" custom_title="0" dock_id="2" table="4,16:mainTarifMalzemeleri"/><dock_state state="000000ff00000000fd000000010000000200000492000002c3fc0100000002fb000000160064006f0063006b00420072006f00770073006500310100000000000004920000000000000000fb000000160064006f0063006b00420072006f00770073006500320100000000000004920000012a00ffffff000002920000000000000004000000040000000800000008fc00000000"/><default_encoding codec=""/><browse_table_settings><table schema="main" name="KaloriOgleleri" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="24"/><column index="2" value="135"/><column index="3" value="98"/><column index="4" value="115"/><column index="5" value="41"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="Malzemeler" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="21"/><column index="2" value="53"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="TarifMalzemeleri" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="21"/><column index="2" value="49"/><column index="3" value="80"/><column index="4" value="50"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="Tarifler" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="21"/><column index="2" value="92"/><column index="3" value="47"/><column index="4" value="76"/><column index="5" value="90"/><column index="6" value="107"/><column index="7" value="111"/><column index="8" value="87"/><column index="9" value="102"/><column index="10" value="300"/><column index="11" value="300"/><column index="12" value="90"/><column index="13" value="45"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table></browse_table_settings></tab_browse><tab_sql><sql name="SQL 1">INSERT OR REPLACE INTO Malzemeler (id, ad) VALUES
+(1, 'Et'), (2, 'Kıyma'), (3, 'Patlıcan'), (4, 'Soğan'), (5, 'Salça'),
+(6, 'Zeytinyağı'), (7, 'Peynir'), (8, 'Un'), (9, 'Mercimek'), (10, 'Pirinç'),
+(11, 'Bulgur'), (12, 'Şehriye'), (13, 'Domates'), (14, 'Biber'), (15, 'Tavuk'),
+(16, 'Somon'), (17, 'Hamsi'), (18, 'Yumurta'), (19, 'Nohut'), (20, 'Barbunya'),
+(21, 'Pastırma'), (22, 'Havuç'), (23, 'Bezelye'), (24, 'Kabak'), (25, 'Ispanak'),
+(26, 'Pırasa'), (27, 'Semizotu'), (28, 'Sarımsak'), (29, 'Maydanoz'), (30, 'Dereotu'),
+(31, 'Nane (taze)'), (32, 'Limon'), (33, 'Patates'), (34, 'Kuru Patlıcan'), (35, 'Asma Yaprağı'),
+(36, 'İrmik'), (37, 'Mısır Unu'), (38, 'Pide'), (39, 'Yufka'), (40, 'Tel Kadayıf'),
+(41, 'Yoğurt'), (42, 'Süzme Yoğurt'), (43, 'Süt'), (44, 'Sıvı Yağ'), (45, 'Tuz'),
+(46, 'Karabiber'), (47, 'Pul Biber'), (48, 'Kimyon'), (49, 'Kekik'), (50, 'Nane (kuru)'),
+(51, 'Nar Ekşisi'), (52, 'Tahin'), (53, 'Kuş Üzümü'), (54, 'Çam Fıstığı'), (55, 'Ceviz'),
+(56, 'Şeker'), (57, 'Vanilya'), (58, 'Kakao'), (59, 'Çikolata'), (60, 'Kuru Kayısı'),
+(61, 'Kuru İncir'), (62, 'Fındık'), (63, 'Badem'), (64, 'Su'), (65, 'Ekmek'),
+(66, 'Sirke'), (67, 'Kırmızı Lahana'), (68, 'Haşlanmış Yumurta'), (69, 'Krema'), (70, 'Nişasta'),
+(71, 'Portakal'), (72, 'Tarçın'), (73, 'Karanfil'), (74, 'Zencefil'), (75, 'Çörek Otu'),
+(76, 'Susam'), (77, 'Kırmızı Toz Biber'), (78, 'Defne Yaprağı'), (79, 'Kırmızı Mercimek'), (80, 'Yeşil Mercimek');
+INSERT OR REPLACE INTO Tarifler (id, ad, vegan, vejetaryen, kategori, fotografAdi, hazirlamaSuresi, pismeSuresi, porsiyonSayisi, aciklama, yapilisAdimlari, toplamKalori, favori) VALUES
+(1, 'Şehriyeli Tavuk Çorbası', 0, 0, 'Çorba', 'sehriyeli_tavuk_corbasi', '15 dk', '30 dk', 4, 'Besleyici ve doyurucu bir çorba.', 'Tavukları haşlayın, şehriyeyi kavurun, suyu ekleyip pişirin.', 280.0, 0),
+(2, 'Zeytinyağlı Enginar', 1, 1, 'Zeytinyağlılar', 'zeytinyagli_enginar', '20 dk', '40 dk', 4, 'Hafif ve sağlıklı bir zeytinyağlı lezzet.', 'Enginarları temizleyin, havuç ve bezelye ile zeytinyağında pişirin.', 280.0, 0),
+(3, 'Şehriyeli Pilav', 0, 1, 'Pilavlar', 'sehriyeli_pilav', '10 dk', '20 dk', 4, 'Yemeklerin vazgeçilmez eşlikçisi.', 'Pirinç ve şehriyeyi kavurun, sıcak su ekleyip suyunu çekene kadar pişirin.', 350.0, 0),
+(4, 'Ezogelin Çorbası', 0, 1, 'Çorba', 'ezogelin_corbasi', '15 dk', '30 dk', 4, 'Acı severlerin favorisi, doyurucu bir çorba.', 'Mercimek, bulgur ve pirinci haşlayın. Salçalı sos hazırlayıp karıştırın.', 260.0, 0),
+(5, 'Hünkar Beğendi', 0, 0, 'Ana Yemek', 'hunkar_begendi', '30 dk', '60 dk', 2, 'Osmanlı mutfağından eşsiz bir lezzet.', 'Közlenmiş patlıcan püresi üzerine et soteyi ekleyin.', 680.0, 0),
+(6, 'İçli Köfte', 0, 0, 'Ara Sıcak', 'icli_kofte', '45 dk', '20 dk', 6, 'Doğu mutfağının incisi, özel günler için ideal.', 'İnce bulgurdan dış harcı hazırlayın, kıymalı iç harcı doldurup haşlayın veya kızartın.', 320.0, 0),
+(7, 'Fellah Köftesi', 1, 1, 'Köfteler', 'fellah_koftesi', '25 dk', '20 dk', 4, 'Nefis sosuyla lezzetli bir bulgur köftesi.', 'İnce bulgurdan köfteler yapın, salçalı sarımsaklı sosla servis edin.', 290.0, 0),
+(8, 'Sütlü Domates Çorbası', 0, 1, 'Çorba', 'sutlu_domates_corbasi', '10 dk', '25 dk', 3, 'Kremalı ve doyurucu bir çorba.', 'Domatesleri haşlayın, püre yapın. Unlu tereyağında kavurup sütle kıvam verin.', 220.0, 0),
+(9, 'Fırında Somon', 0, 0, 'Deniz Ürünleri', 'firinda_somon', '10 dk', '20 dk', 2, 'Sağlıklı ve pratik bir balık yemeği.', 'Somon filetoları baharatlarla fırında pişirin.', 480.0, 0),
+(10, 'Etli Kuru Fasulye', 0, 0, 'Baklagiller', 'etli_kuru_fasulye', '30 dk', '90 dk', 4, 'Türk mutfağının klasiklerinden.', 'Haşlanmış kuru fasulyeyi et ve salçalı sosla pişirin.', 420.0, 0),
+(11, 'Yayla Çorbası', 0, 1, 'Çorba', 'yayla_corbasi', '10 dk', '20 dk', 4, 'Yoğurtlu, naneli ferahlatıcı bir çorba.', 'Yoğurt, un ve yumurta karışımını çorbaya ekleyip naneli sosla servis edin.', 200.0, 0),
+(12, 'Pastırmalı Humus', 0, 0, 'Mezeler', 'pastirmali_humus', '15 dk', '10 dk', 4, 'Ortadoğu mutfağının sevilen mezesi.', 'Nohut püresini tahin ve limonla karıştırın, üzerine pastırma ekleyin.', 380.0, 0),
+(13, 'Zeytinyağlı Barbunya', 1, 1, 'Zeytinyağlılar', 'zeytinyagli_barbunya', '20 dk', '40 dk', 4, 'Yaz aylarının hafif ve lezzetli yemeği.', 'Barbunyayı sebzelerle zeytinyağında pişirin.', 270.0, 0),
+(14, 'Patates Köftesi', 0, 1, 'Köfteler', 'patates_koftesi', '20 dk', '15 dk', 3, 'Pratik ve doyurucu bir alternatif.', 'Haşlanmış patatesleri ezin, baharatlarla karıştırıp köfte şeklinde kızartın.', 310.0, 0),
+(15, 'Kaşarlı Mantar', 0, 1, 'Ara Sıcak', 'kasarli_mantar', '10 dk', '15 dk', 2, 'Fırında pratik ve lezzetli bir başlangıç.', 'Mantarları fırında kaşar peyniri ile pişirin.', 240.0, 0),
+(16, 'Lazanya', 0, 0, 'Hamur İşleri', 'lazanya', '30 dk', '40 dk', 6, 'İtalyan mutfağının klasik lezzeti.', 'Kat kat hamur, kıymalı sos ve beşamel sos ile fırında pişirin.', 600.0, 0),
+(17, 'Islak Kek', 0, 1, 'Tatlılar', 'islak_kek', '15 dk', '30 dk', 8, 'Bol çikolatalı, nemli ve lezzetli bir kek.', 'Keki hazırlayın, pişince sıcak şerbetle ıslatın.', 400.0, 0),
+(18, 'Sebze Mücver', 0, 1, 'Sebze Yemekleri', 'sebze_mucver', '20 dk', '20 dk', 4, 'Hafif ve sağlıklı bir sebze yemeği.', 'Rendelenmiş sebzeleri un ve yumurta ile karıştırıp kızartın.', 250.0, 0),
+(19, 'Kuru Patlıcan Dolması', 1, 1, 'Dolmalar', 'kuru_patlican_dolmasi', '40 dk', '60 dk', 6, 'Güneydoğu mutfağının eşsiz lezzeti.', 'Kuru patlıcanları haşlayın, pirinçli iç harcı doldurup pişirin.', 380.0, 0),
+(20, 'Sütlaç', 0, 1, 'Tatlılar', 'sutlac', '15 dk', '45 dk', 4, 'Klasik Türk tatlısı, fırında üzeri kızarmış.', 'Pirinç ve sütle pişirin, fırında üzeri kızarana kadar bekletin.', 300.0, 0),
+(21, 'Sufle', 0, 1, 'Tatlılar', 'sufle', '20 dk', '15 dk', 2, 'Akışkan çikolatalı, hafif ve lezzetli bir tatlı.', 'Çikolatalı karışımı hazırlayın, fırında kabarıncaya kadar pişirin.', 450.0, 0),
+(22, 'Adana Kebap', 0, 0, 'Kebaplar', 'adana_kebap', '20 dk', '25 dk', 2, 'Acılı ve baharatlı geleneksel Adana kebabı.', 'Kıyma ve baharatları karıştırın, şişe saplayıp ızgarada pişirin.', 700.0, 0),
+(23, 'İskender Kebap', 0, 0, 'Kebaplar', 'iskender_kebap', '30 dk', '20 dk', 2, 'Döner etinin pide, sos ve yoğurtla buluşması.', 'Döner etini hazırlayın, pidelerin üzerine koyup sos ve yoğurtla servis edin.', 750.0, 0),
+(24, 'Mantı', 0, 0, 'Hamur İşleri', 'manti', '60 dk', '20 dk', 4, 'Küçük hamur parçacıklarının kıymayla buluşması.', 'Mantıyı hazırlayın, haşlayıp sarımsaklı yoğurt ve naneli yağ ile servis edin.', 500.0, 0),
+(25, 'Yaprak Sarma', 1, 1, 'Dolmalar', 'yaprak_sarma', '60 dk', '90 dk', 6, 'Zeytinyağlı veya etli olarak hazırlanan geleneksel lezzet.', 'Asma yapraklarına pirinçli iç harcı sarıp kısık ateşte pişirin.', 320.0, 0),
+(26, 'Karnıyarık', 0, 0, 'Sebze Yemekleri', 'karniyarik', '25 dk', '35 dk', 3, 'Kıymalı iç harcıyla doldurulmuş patlıcan.', 'Patlıcanları kızartın, kıymalı harcı doldurup fırında pişirin.', 450.0, 0),
+(27, 'İmam Bayıldı', 1, 1, 'Zeytinyağlılar', 'imam_bayildi', '30 dk', '45 dk', 4, 'Zeytinyağlı, domatesli ve soğanlı patlıcan yemeği.', 'Patlıcanları kızartın, soğanlı domatesli harcı doldurup fırında pişirin.', 300.0, 0),
+(28, 'Güveç', 0, 0, 'Ana Yemek', 'guvec', '20 dk', '90 dk', 4, 'Etli ve sebzeli geleneksel tencere yemeği.', 'Et ve sebzeleri güveç kabında fırında pişirin.', 580.0, 0),
+(29, 'Menemen', 0, 1, 'Kahvaltılık', 'menemen', '10 dk', '15 dk', 2, 'Türk kahvaltısının vazgeçilmezi.', 'Yumurta, domates ve biberle hazırlanan pratik kahvaltılık.', 250.0, 0),
+(30, 'Kısır', 1, 1, 'Salatalar', 'kisir', '20 dk', '0 dk', 4, 'Bulgur, domates ve yeşilliklerle hazırlanan ferahlatıcı salata.', 'İnce bulguru ıslatın, domates salçası ve yeşilliklerle karıştırın.', 220.0, 0),
+(31, 'Çiğ Köfte', 1, 1, 'Mezeler', 'cig_kofte', '30 dk', '0 dk', 6, 'Bulgur ve baharatlarla hazırlanan etsiz köfte.', 'İnce bulguru salça ve baharatlarla yoğurun.', 280.0, 0),
+(32, 'Balık Buğulama', 0, 0, 'Deniz Ürünleri', 'balik_bugulama', '15 dk', '30 dk', 2, 'Hafif ve sağlıklı bir balık yemeği.', 'Balığı sebzelerle buharda veya az suyla pişirin.', 380.0, 0),
+(33, 'Hamsi Tava', 0, 0, 'Deniz Ürünleri', 'hamsi_tava', '15 dk', '20 dk', 2, 'Karadeniz mutfağının vazgeçilmezi.', 'Hamsileri mısır ununa bulayıp tavada kızartın.', 420.0, 0),
+(34, 'Köfte Patates', 0, 0, 'Ana Yemek', 'kofte_patates', '20 dk', '30 dk', 3, 'Çocukların ve yetişkinlerin favorisi.', 'Köfteleri hazırlayın, patatesle birlikte fırında veya tavada pişirin.', 550.0, 0),
+(35, 'Fırında Tavuk But', 0, 0, 'Ana Yemek', 'firinda_tavuk_but', '15 dk', '45 dk', 2, 'Pratik ve lezzetli fırın yemeği.', 'Tavuk butlarını baharatlarla fırında pişirin.', 520.0, 0),
+(36, 'Sebzeli Güveç', 1, 1, 'Sebze Yemekleri', 'sebzeli_guvec', '20 dk', '60 dk', 4, 'Bol sebzeli, sağlıklı ve doyurucu güveç.', 'Çeşitli sebzeleri güveç kabında fırında pişirin.', 300.0, 0),
+(37, 'Zeytinyağlı Yaprak Sarma', 1, 1, 'Dolmalar', 'zeytinyagli_yaprak_sarma', '60 dk', '90 dk', 6, 'Zeytinyağlı ve pirinçli iç harcıyla.', 'Asma yapraklarına pirinçli iç harcı sarıp kısık ateşte pişirin.', 320.0, 0),
+(38, 'Aşure', 0, 1, 'Tatlılar', 'asure', '30 dk', '60 dk', 8, 'Bereketin ve paylaşımın tatlısı.', 'Buğday, nohut, kuru meyveler ve kuruyemişlerle hazırlanan geleneksel tatlı.', 380.0, 0),
+(39, 'Revani', 0, 1, 'Tatlılar', 'revani', '20 dk', '30 dk', 6, 'Şerbetli, hafif ve lezzetli bir irmik tatlısı.', 'İrmik kekini hazırlayın, sıcak şerbetle ıslatın.', 350.0, 0),
+(40, 'Kemalpaşa Tatlısı', 0, 1, 'Tatlılar', 'kemalpasa_tatlisi', '10 dk', '20 dk', 6, 'Şerbetli, pratik bir peynir tatlısı.', 'Hazır Kemalpaşa tatlısını şerbetle pişirin.', 330.0, 0),
+(41, 'Künefe', 0, 1, 'Tatlılar', 'kunefe', '15 dk', '20 dk', 2, 'Sıcak peynirli, şerbetli tel kadayıf tatlısı.', 'Kadayıf ve peyniri katmanlayıp kızartın, sıcak şerbetle servis edin.', 650.0, 0),
+(42, 'Cacık', 0, 1, 'Mezeler', 'cacik', '10 dk', '0 dk', 4, 'Ferahlatıcı yoğurtlu salatalık mezesi.', 'Yoğurt, salatalık, sarımsak ve nane ile hazırlayın.', 120.0, 0),
+(43, 'Gavurdağı Salatası', 1, 1, 'Salatalar', 'gavurdagi_salatasi', '15 dk', '0 dk', 4, 'Bol domatesli, cevizli ve nar ekşili salata.', 'Domates, biber, soğan ve cevizi doğrayıp nar ekşisiyle karıştırın.', 180.0, 0),
+(44, 'Haydari', 0, 1, 'Mezeler', 'haydari', '10 dk', '0 dk', 4, 'Sarımsaklı ve naneli yoğurt mezesi.', 'Süzme yoğurt, sarımsak ve nane ile hazırlayın.', 150.0, 0),
+(45, 'Humus', 1, 1, 'Mezeler', 'humus', '15 dk', '0 dk', 4, 'Ortadoğu mutfağının klasik nohut ezmesi.', 'Haşlanmış nohut, tahin, limon suyu ve sarımsakla hazırlayın.', 280.0, 0),
+(46, 'Mercimek Köftesi', 1, 1, 'Köfteler', 'mercimek_koftesi', '25 dk', '0 dk', 6, 'Kırmızı mercimek ve bulgurdan yapılan lezzetli köfte.', 'Haşlanmış mercimek ve ince bulguru yoğurup şekil verin.', 250.0, 0),
+(47, 'Pırasa Yemeği', 1, 1, 'Sebze Yemekleri', 'pirasa_yemegi', '20 dk', '35 dk', 4, 'Zeytinyağlı, hafif ve sağlıklı bir sebze yemeği.', 'Pırasayı havuç ve pirinçle zeytinyağında pişirin.', 230.0, 0),
+(48, 'Kabak Tatlısı', 1, 1, 'Tatlılar', 'kabak_tatlisi', '15 dk', '60 dk', 6, 'Geleneksel, hafif ve lezzetli bir kabak tatlısı.', 'Kabakları şekerle pişirin, soğuyunca servis edin.', 320.0, 0),
+(49, 'Kalburabastı', 0, 1, 'Tatlılar', 'kalburabasti', '25 dk', '25 dk', 8, 'Şerbetli, cevizli ve geleneksel bir tatlı.', 'Hamuru hazırlayın, kalburda şekil verip fırında pişirin, sıcak şerbetle ıslatın.', 400.0, 0),
+(50, 'Su Böreği', 0, 1, 'Hamur İşleri', 'su_boregi', '45 dk', '30 dk', 8, 'Kat kat yufkası ve peynirli iç harcıyla.', 'Yufkaları haşlayın, peynirli harcı arasına koyup fırında pişirin.', 480.0, 0),
+(51, 'Poğaça', 0, 1, 'Hamur İşleri', 'pogaca', '20 dk', '25 dk', 12, 'Kahvaltıların ve çay saatlerinin vazgeçilmezi.', 'Hamuru hazırlayın, şekil verip fırında pişirin.', 200.0, 0),
+(52, 'Sigara Böreği', 0, 1, 'Hamur İşleri', 'sigara_boregi', '20 dk', '15 dk', 8, 'Çayın yanına veya kahvaltıya pratik bir atıştırmalık.', 'Yufkalara peynirli harç koyup sarın, kızartın.', 280.0, 0),
+(53, 'Gözleme (Peynirli)', 0, 1, 'Hamur İşleri', 'gozleme_peynirli', '25 dk', '15 dk', 2, 'Geleneksel Türk lezzeti, kahvaltı veya ara öğün için ideal.', 'Hamuru açın, peynirli harç koyup sacda pişirin.', 400.0, 0),
+(54, 'Zeytinyağlı Taze Fasulye', 1, 1, 'Zeytinyağlılar', 'zeytinyagli_taze_fasulye', '20 dk', '45 dk', 4, 'Yaz aylarının hafif ve lezzetli sebze yemeği.', 'Taze fasulyeyi domates ve zeytinyağı ile pişirin.', 260.0, 0),
+(55, 'Ispanak Yemeği (Zeytinyağlı)', 1, 1, 'Sebze Yemekleri', 'ispanak_yemegi_zeytinyagli', '15 dk', '25 dk', 3, 'Sağlıklı ve pratik bir ıspanak yemeği.', 'Ispanağı soğan ve pirinçle zeytinyağında pişirin.', 210.0, 0),
+(56, 'Bulgur Pilavı', 1, 1, 'Pilavlar', 'bulgur_pilavi', '10 dk', '20 dk', 4, 'Doyurucu ve sağlıklı bir pilav alternatifi.', 'Bulguru domates salçası ve tereyağı ile kavurup pişirin.', 300.0, 0),
+(57, 'İç Pilav', 0, 1, 'Pilavlar', 'ic_pilav', '15 dk', '25 dk', 4, 'Farklı lezzetlerle zenginleştirilmiş özel pilav.', 'Pirinç, kuş üzümü, fıstık ve baharatlarla hazırlayın.', 380.0, 0),
+(58, 'Hamsili Pilav', 0, 0, 'Deniz Ürünleri', 'hamsili_pilav', '20 dk', '35 dk', 3, 'Karadeniz mutfağının özel lezzeti.', 'Hamsi ve pirinçle fırında hazırlanan pilav.', 450.0, 0),
+(59, 'Karışık Kızartma', 0, 1, 'Ara Sıcak', 'karisik_kizartma', '25 dk', '20 dk', 4, 'Sebzelerin lezzetli birlikteliği.', 'Patlıcan, kabak, biber ve patatesi kızartın, yoğurtla servis edin.', 480.0, 0),
+(60, 'Kabak Mücveri', 0, 1, 'Sebze Yemekleri', 'kabak_mucveri', '20 dk', '15 dk', 3, 'Hafif ve lezzetli bir kabak tarifi.', 'Rendelenmiş kabakları yumurta ve unla karıştırıp kızartın.', 260.0, 0),
+(61, 'Güllaç', 0, 1, 'Tatlılar', 'gullac', '20 dk', '0 dk', 6, 'Ramazan ayının özel sütlü tatlısı.', 'Güllaç yapraklarını sütle ıslatıp katmanlayın, üzerine ceviz serpin.', 300.0, 0),
+(62, 'Trileçe', 0, 1, 'Tatlılar', 'trilece', '30 dk', '40 dk', 8, 'Üç sütlü, hafif ve popüler bir Balkan tatlısı.', 'Sünger keki hazırlayın, üç farklı sütle ıslatıp karamel sosu ekleyin.', 420.0, 0),
+(63, 'Profiterol', 0, 1, 'Tatlılar', 'profiterol', '40 dk', '25 dk', 6, 'Kremalı topların çikolata sosuyla buluşması.', 'Hamur toplarını pişirin, içini krema ile doldurup çikolata sosu gezdirin.', 480.0, 0),
+(64, 'Krem Karamel', 0, 1, 'Tatlılar', 'krem_karamel', '20 dk', '45 dk', 4, 'Hafif ve lezzetli bir Fransız tatlısı.', 'Karameli hazırlayın, yumurtalı süt karışımını ekleyip fırında pişirin.', 300.0, 0),
+(65, 'Şambali Tatlısı', 0, 1, 'Tatlılar', 'sambali_tatlisi', '20 dk', '40 dk', 8, 'Geleneksel, şerbetli ve irmikli bir tatlı.', 'İrmik hamurunu hazırlayın, pişirip sıcak şerbetle ıslatın.', 360.0, 0),
+(66, 'Un Helvası', 0, 1, 'Tatlılar', 'un_helvasi', '15 dk', '10 dk', 4, 'Pratik ve lezzetli, geleneksel un helvası.', 'Unu tereyağında kavurun, şerbeti ekleyip kıvam alınca servis edin.', 320.0, 0),
+(67, 'Lokma', 0, 1, 'Tatlılar', 'lokma', '25 dk', '15 dk', 6, 'Şerbetli, hafif ve lezzetli bir lokma tatlısı.', 'Mayalı hamuru kızartın, soğuk şerbetle buluşturun.', 390.0, 0),
+(68, 'Ekmek Kadayıfı', 0, 1, 'Tatlılar', 'ekmek_kadayifi', '20 dk', '40 dk', 6, 'Kaymakla servis edilen şerbetli ekmek tatlısı.', 'Ekmek kadayıfını şerbetle ıslatın, kaymakla servis edin.', 450.0, 0),
+(69, 'Fındık Lahmacun', 0, 0, 'Hamur İşleri', 'findik_lahmacun', '20 dk', '10 dk', 4, 'Küçük boyutlu, pratik ve lezzetli lahmacun.', 'İnce hamura kıymalı harç sürüp fırında pişirin.', 280.0, 0),
+(70, 'Piyaz', 1, 1, 'Salatalar', 'piyaz', '15 dk', '0 dk', 4, 'Fasulye, soğan, domates ve yumurta ile hazırlanan ferahlatıcı salata.', 'Haşlanmış fasulyeyi sebzeler ve sosla karıştırın.', 200.0, 0),
+(71, 'Yoğurtlu Semizotu Salatası', 0, 1, 'Salatalar', 'yogurtlu_semizotu_salatasi', '10 dk', '0 dk', 3, 'Hafif ve sağlıklı, yoğurtlu semizotu salatası.', 'Semizotunu yıkayın, yoğurt ve sarımsakla karıştırın.', 150.0, 0);
+-- Şehriyeli Tavuk Çorbası (ID: 1)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (1, 15, '300 gr'), (1, 12, '50 gr'), (1, 4, '1 adet'), (1, 28, '2 diş'), (1, 6, '20 ml'), (1, 45, '1 çay kaşığı'), (1, 46, '0.5 çay kaşığı'), (1, 64, '1000 ml');
+-- Zeytinyağlı Enginar (ID: 2)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (2, 18, '4 adet'), (2, 22, '1 adet'), (2, 23, '100 gr'), (2, 4, '1 adet'), (2, 6, '50 ml'), (2, 32, '0.5 adet'), (2, 45, '1 çay kaşığı'), (2, 64, '200 ml');
+-- Şehriyeli Pilav (ID: 3)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (3, 10, '250 gr'), (3, 12, '50 gr'), (3, 44, '30 ml'), (3, 45, '1 çay kaşığı'), (3, 64, '400 ml');
+-- Ezogelin Çorbası (ID: 4)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (4, 9, '150 gr'), (4, 11, '50 gr'), (4, 10, '30 gr'), (4, 5, '1 yemek kaşığı'), (4, 4, '1 adet'), (4, 28, '2 diş'), (4, 6, '20 ml'), (4, 45, '1 çay kaşığı'), (4, 47, '0.5 çay kaşığı'), (4, 50, '0.5 çay kaşığı'), (4, 64, '1200 ml');
+-- Hünkar Beğendi (ID: 5)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (5, 3, '3 adet'), (5, 1, '300 gr'), (5, 4, '1 adet'), (5, 5, '1 yemek kaşığı'), (5, 6, '30 ml'), (5, 8, '20 gr'), (5, 43, '200 ml'), (5, 45, '1 çay kaşığı'), (5, 46, '0.5 çay kaşığı');
+-- İçli Köfte (ID: 6)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (6, 11, '300 gr'), (6, 2, '200 gr'), (6, 4, '1 adet'), (6, 29, '0.5 demet'), (6, 55, '50 gr'), (6, 45, '1 çay kaşığı'), (6, 46, '0.5 çay kaşığı'), (6, 48, '0.5 çay kaşığı'), (6, 44, '100 ml');
+-- Fellah Köftesi (ID: 7)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (7, 11, '200 gr'), (7, 8, '50 gr'), (7, 5, '1 yemek kaşığı'), (7, 28, '3 diş'), (7, 6, '30 ml'), (7, 31, '0.5 demet'), (7, 45, '1 çay kaşığı'), (7, 47, '0.5 çay kaşığı');
+-- Sütlü Domates Çorbası (ID: 8)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (8, 13, '3 adet'), (8, 43, '500 ml'), (8, 8, '20 gr'), (8, 6, '20 ml'), (8, 45, '1 çay kaşığı'), (8, 46, '0.5 çay kaşığı');
+-- Fırında Somon (ID: 9)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (9, 16, '400 gr'), (9, 32, '1 adet'), (9, 6, '30 ml'), (9, 45, '1 çay kaşığı'), (9, 46, '0.5 çay kaşığı'), (9, 49, '0.5 çay kaşığı');
+-- Etli Kuru Fasulye (ID: 10)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (10, 19, '250 gr'), (10, 1, '200 gr'), (10, 4, '1 adet'), (10, 5, '1 yemek kaşığı'), (10, 6, '30 ml'), (10, 45, '1 çay kaşığı'), (10, 46, '0.5 çay kaşığı'), (10, 64, '800 ml');
+-- Yayla Çorbası (ID: 11)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (11, 41, '400 gr'), (11, 8, '15 gr'), (11, 18, '1 adet'), (11, 50, '0.5 çay kaşığı'), (11, 6, '15 ml'), (11, 45, '1 çay kaşığı'), (11, 64, '800 ml');
+-- Pastırmalı Humus (ID: 12)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (12, 19, '250 gr'), (12, 52, '50 gr'), (12, 32, '0.5 adet'), (12, 28, '2 diş'), (12, 21, '100 gr'), (12, 6, '20 ml'), (12, 45, '1 çay kaşığı');
+-- Zeytinyağlı Barbunya (ID: 13)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (13, 20, '300 gr'), (13, 4, '1 adet'), (13, 13, '2 adet'), (13, 14, '1 adet'), (13, 6, '40 ml'), (13, 45, '1 çay kaşığı'), (13, 64, '300 ml');
+-- Patates Köftesi (ID: 14)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (14, 33, '500 gr'), (14, 18, '1 adet'), (14, 8, '30 gr'), (14, 29, '0.5 demet'), (14, 45, '1 çay kaşığı'), (14, 46, '0.5 çay kaşığı'), (14, 44, '100 ml');
+-- Kaşarlı Mantar (ID: 15)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (15, 7, '100 gr'), (15, 4, '1 adet'), (15, 6, '20 ml'), (15, 45, '0.5 çay kaşığı'), (15, 46, '0.5 çay kaşığı');
+-- Lazanya (ID: 16)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (16, 2, '300 gr'), (16, 13, '3 adet'), (16, 4, '1 adet'), (16, 5, '1 yemek kaşığı'), (16, 8, '50 gr'), (16, 43, '500 ml'), (16, 7, '150 gr'), (16, 45, '1 çay kaşığı'), (16, 46, '0.5 çay kaşığı');
+-- Islak Kek (ID: 17)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (17, 8, '200 gr'), (17, 56, '250 gr'), (17, 18, '3 adet'), (17, 43, '200 ml'), (17, 44, '100 ml'), (17, 58, '30 gr'), (17, 59, '100 gr'), (17, 64, '200 ml');
+-- Sebze Mücver (ID: 18)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (18, 24, '2 adet'), (18, 22, '1 adet'), (18, 14, '1 adet'), (18, 4, '0.5 adet'), (18, 18, '2 adet'), (18, 8, '50 gr'), (18, 29, '0.5 demet'), (18, 45, '1 çay kaşığı'), (18, 46, '0.5 çay kaşığı'), (18, 44, '100 ml');
+-- Kuru Patlıcan Dolması (ID: 19)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (19, 34, '10 adet'), (19, 10, '150 gr'), (19, 4, '1 adet'), (19, 5, '1 yemek kaşığı'), (19, 6, '40 ml'), (19, 29, '0.5 demet'), (19, 31, '0.5 demet'), (19, 45, '1 çay kaşığı'), (19, 47, '0.5 çay kaşığı'), (19, 51, '1 yemek kaşığı'), (19, 64, '400 ml');
+-- Sütlaç (ID: 20)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (20, 10, '100 gr'), (20, 43, '1000 ml'), (20, 56, '200 gr'), (20, 57, '1 paket'), (20, 72, '0.5 çay kaşığı'), (20, 64, '200 ml');
+-- Sufle (ID: 21)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (21, 59, '150 gr'), (21, 18, '2 adet'), (21, 56, '50 gr'), (21, 8, '20 gr'), (21, 43, '50 ml'), (21, 45, '0.1 çay kaşığı');
+-- Adana Kebap (ID: 22)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (22, 2, '500 gr'), (22, 14, '2 adet'), (22, 4, '0.5 adet'), (22, 47, '1 çay kaşığı'), (22, 45, '1 çay kaşığı'), (22, 46, '0.5 çay kaşığı'), (22, 72, '0.5 çay kaşığı');
+-- İskender Kebap (ID: 23)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (23, 1, '300 gr'), (23, 38, '2 adet'), (23, 13, '2 adet'), (23, 5, '1 yemek kaşığı'), (23, 41, '200 gr'), (23, 6, '30 ml'), (23, 45, '1 çay kaşığı');
+-- Mantı (ID: 24)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (24, 8, '300 gr'), (24, 18, '1 adet'), (24, 2, '200 gr'), (24, 4, '1 adet'), (24, 28, '2 diş'), (24, 41, '300 gr'), (24, 50, '1 çay kaşığı'), (24, 47, '0.5 çay kaşığı'), (24, 6, '20 ml'), (24, 45, '1 çay kaşığı'), (24, 64, '1000 ml');
+-- Yaprak Sarma (ID: 25)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (25, 35, '300 gr'), (25, 10, '200 gr'), (25, 2, '150 gr'), (25, 4, '2 adet'), (25, 5, '1 yemek kaşığı'), (25, 6, '50 ml'), (25, 29, '1 demet'), (25, 31, '0.5 demet'), (25, 45, '1 çay kaşığı'), (25, 46, '0.5 çay kaşığı'), (25, 51, '1 yemek kaşığı'), (25, 64, '500 ml');
+-- Karnıyarık (ID: 26)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (26, 3, '3 adet'), (26, 2, '200 gr'), (26, 4, '1 adet'), (26, 13, '2 adet'), (26, 14, '2 adet'), (26, 5, '1 yemek kaşığı'), (26, 44, '100 ml'), (26, 6, '20 ml'), (26, 45, '1 çay kaşığı'), (26, 46, '0.5 çay kaşığı'), (26, 64, '200 ml');
+-- İmam Bayıldı (ID: 27)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (27, 3, '3 adet'), (27, 4, '2 adet'), (27, 13, '3 adet'), (27, 14, '2 adet'), (27, 28, '3 diş'), (27, 29, '0.5 demet'), (27, 6, '100 ml'), (27, 45, '1 çay kaşığı'), (27, 46, '0.5 çay kaşığı'), (27, 64, '200 ml');
+-- Güveç (ID: 28)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (28, 1, '400 gr'), (28, 33, '2 adet'), (28, 13, '3 adet'), (28, 14, '2 adet'), (28, 4, '1 adet'), (28, 28, '3 diş'), (28, 5, '1 yemek kaşığı'), (28, 6, '30 ml'), (28, 45, '1 çay kaşığı'), (28, 46, '0.5 çay kaşığı'), (28, 64, '300 ml');
+-- Menemen (ID: 29)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (29, 18, '3 adet'), (29, 13, '2 adet'), (29, 14, '2 adet'), (29, 4, '0.5 adet'), (29, 6, '20 ml'), (29, 45, '1 çay kaşığı'), (29, 47, '0.5 çay kaşığı');
+-- Kısır (ID: 30)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (30, 11, '200 gr'), (30, 5, '1 yemek kaşığı'), (30, 4, '1 adet'), (30, 29, '1 demet'), (30, 31, '0.5 demet'), (30, 51, '2 yemek kaşığı'), (30, 6, '30 ml'), (30, 32, '0.5 adet'), (30, 45, '1 çay kaşığı'), (30, 47, '0.5 çay kaşığı');
+-- Çiğ Köfte (ID: 31)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (31, 11, '300 gr'), (31, 5, '2 yemek kaşığı'), (31, 4, '1 adet'), (31, 28, '3 diş'), (31, 29, '1 demet'), (31, 31, '0.5 demet'), (31, 51, '2 yemek kaşığı'), (31, 6, '30 ml'), (31, 45, '1 çay kaşığı'), (31, 47, '1 çay kaşığı'), (31, 72, '0.5 çay kaşığı');
+-- Balık Buğulama (ID: 32)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (32, 16, '500 gr'), (32, 13, '2 adet'), (32, 4, '1 adet'), (32, 14, '1 adet'), (32, 32, '0.5 adet'), (32, 29, '0.5 demet'), (32, 6, '30 ml'), (32, 45, '1 çay kaşığı'), (32, 46, '0.5 çay kaşığı'), (32, 64, '200 ml');
+-- Hamsi Tava (ID: 33)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (33, 17, '500 gr'), (33, 37, '100 gr'), (33, 44, '200 ml'), (33, 45, '1 çay kaşığı'), (33, 32, '0.5 adet');
+-- Köfte Patates (ID: 34)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (34, 2, '300 gr'), (34, 33, '3 adet'), (34, 4, '1 adet'), (34, 18, '1 adet'), (34, 8, '30 gr'), (34, 5, '1 yemek kaşığı'), (34, 6, '30 ml'), (34, 45, '1 çay kaşığı'), (34, 46, '0.5 çay kaşığı');
+-- Fırında Tavuk But (ID: 35)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (35, 15, '4 adet'), (35, 33, '2 adet'), (35, 4, '1 adet'), (35, 13, '2 adet'), (35, 14, '1 adet'), (35, 6, '40 ml'), (35, 45, '1 çay kaşığı'), (35, 46, '0.5 çay kaşığı'), (35, 49, '0.5 çay kaşığı');
+-- Sebzeli Güveç (ID: 36)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (36, 33, '2 adet'), (36, 3, '1 adet'), (36, 24, '1 adet'), (36, 22, '1 adet'), (36, 13, '2 adet'), (36, 14, '1 adet'), (36, 4, '1 adet'), (36, 28, '2 diş'), (36, 5, '1 yemek kaşığı'), (36, 6, '30 ml'), (36, 45, '1 çay kaşığı'), (36, 46, '0.5 çay kaşığı'), (36, 64, '300 ml');
+-- Zeytinyağlı Yaprak Sarma (ID: 37)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (37, 35, '300 gr'), (37, 10, '200 gr'), (37, 4, '2 adet'), (37, 5, '1 yemek kaşığı'), (37, 6, '50 ml'), (37, 29, '1 demet'), (37, 31, '0.5 demet'), (37, 45, '1 çay kaşığı'), (37, 46, '0.5 çay kaşığı'), (37, 51, '1 yemek kaşığı'), (37, 64, '500 ml');
+-- Aşure (ID: 38)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (38, 11, '200 gr'), (38, 19, '100 gr'), (38, 56, '300 gr'), (38, 60, '50 gr'), (38, 61, '50 gr'), (38, 53, '30 gr'), (38, 55, '50 gr'), (38, 62, '50 gr'), (38, 63, '50 gr'), (38, 72, '0.5 çay kaşığı'), (38, 64, '1500 ml');
+-- Revani (ID: 39)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (39, 36, '200 gr'), (39, 8, '50 gr'), (39, 18, '3 adet'), (39, 56, '250 gr'), (39, 43, '100 ml'), (39, 44, '100 ml'), (39, 56, '300 gr'), (39, 64, '400 ml'), (39, 32, '0.5 adet');
+-- Kemalpaşa Tatlısı (ID: 40)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (40, 56, '300 gr'), (40, 64, '400 ml'), (40, 32, '0.5 adet');
+-- Künefe (ID: 41)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (41, 40, '300 gr'), (41, 7, '200 gr'), (41, 44, '100 ml'), (41, 56, '250 gr'), (41, 64, '300 ml'), (41, 32, '0.5 adet');
+-- Cacık (ID: 42)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (42, 41, '300 gr'), (42, 13, '1 adet'), (42, 28, '2 diş'), (42, 31, '0.5 demet'), (42, 6, '10 ml'), (42, 45, '0.5 çay kaşığı');
+-- Gavurdağı Salatası (ID: 43)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (43, 13, '3 adet'), (43, 14, '2 adet'), (43, 4, '1 adet'), (43, 55, '50 gr'), (43, 29, '0.5 demet'), (43, 51, '2 yemek kaşığı'), (43, 6, '30 ml'), (43, 45, '1 çay kaşığı');
+-- Haydari (ID: 44)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (44, 42, '200 gr'), (44, 28, '2 diş'), (44, 50, '0.5 çay kaşığı'), (44, 6, '10 ml'), (44, 45, '0.5 çay kaşığı');
+-- Humus (ID: 45)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (45, 19, '250 gr'), (45, 52, '50 gr'), (45, 32, '0.5 adet'), (45, 28, '2 diş'), (45, 6, '20 ml'), (45, 45, '1 çay kaşığı');
+-- Mercimek Köftesi (ID: 46)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (46, 79, '200 gr'), (46, 11, '100 gr'), (46, 5, '1 yemek kaşığı'), (46, 4, '1 adet'), (46, 29, '1 demet'), (46, 31, '0.5 demet'), (46, 51, '1 yemek kaşığı'), (46, 6, '30 ml'), (46, 45, '1 çay kaşığı'), (46, 47, '0.5 çay kaşığı');
+-- Pırasa Yemeği (ID: 47)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (47, 26, '500 gr'), (47, 22, '1 adet'), (47, 10, '50 gr'), (47, 4, '1 adet'), (47, 13, '1 adet'), (47, 6, '40 ml'), (47, 45, '1 çay kaşığı'), (47, 64, '300 ml');
+-- Kabak Tatlısı (ID: 48)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (48, 24, '800 gr'), (48, 56, '400 gr'), (48, 55, '50 gr');
+-- Kalburabastı (ID: 49)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (49, 8, '300 gr'), (49, 44, '100 ml'), (49, 18, '1 adet'), (49, 56, '300 gr'), (49, 64, '400 ml'), (49, 32, '0.5 adet'), (49, 55, '100 gr');
+-- Su Böreği (ID: 50)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (50, 39, '5 adet'), (50, 7, '200 gr'), (50, 18, '2 adet'), (50, 43, '200 ml'), (50, 44, '50 ml'), (50, 45, '1 çay kaşığı');
+-- Poğaça (ID: 51)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (51, 8, '500 gr'), (51, 43, '200 ml'), (51, 44, '100 ml'), (51, 18, '1 adet'), (51, 56, '10 gr'), (51, 45, '5 gr'), (51, 75, '0.5 çay kaşığı'), (51, 76, '0.5 çay kaşığı');
+-- Sigara Böreği (ID: 52)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (52, 39, '1 adet'), (52, 7, '150 gr'), (52, 29, '0.5 demet'), (52, 44, '200 ml'), (52, 45, '0.5 çay kaşığı');
+-- Gözleme (Peynirli) (ID: 53)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (53, 8, '300 gr'), (53, 7, '200 gr'), (53, 29, '0.5 demet'), (53, 6, '30 ml'), (53, 45, '1 çay kaşığı');
+-- Zeytinyağlı Taze Fasulye (ID: 54)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (54, 13, '3 adet'), (54, 4, '1 adet'), (54, 6, '50 ml'), (54, 45, '1 çay kaşığı'), (54, 64, '200 ml');
+-- Ispanak Yemeği (Zeytinyağlı) (ID: 55)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (55, 25, '500 gr'), (55, 4, '1 adet'), (55, 10, '50 gr'), (55, 13, '1 adet'), (55, 6, '40 ml'), (55, 45, '1 çay kaşığı'), (55, 64, '200 ml');
+-- Bulgur Pilavı (ID: 56)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (56, 11, '250 gr'), (56, 5, '1 yemek kaşığı'), (56, 4, '1 adet'), (56, 6, '30 ml'), (56, 45, '1 çay kaşığı'), (56, 64, '400 ml');
+-- İç Pilav (ID: 57)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (57, 10, '250 gr'), (57, 53, '30 gr'), (57, 54, '30 gr'), (57, 4, '0.5 adet'), (57, 6, '30 ml'), (57, 45, '1 çay kaşığı'), (57, 46, '0.5 çay kaşığı'), (57, 72, '0.5 çay kaşığı'), (57, 64, '400 ml');
+-- Hamsili Pilav (ID: 58)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (58, 17, '400 gr'), (58, 10, '200 gr'), (58, 4, '1 adet'), (58, 29, '0.5 demet'), (58, 31, '0.5 demet'), (58, 6, '30 ml'), (58, 45, '1 çay kaşığı'), (58, 46, '0.5 çay kaşığı'), (58, 64, '300 ml');
+-- Karışık Kızartma (ID: 59)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (59, 3, '1 adet'), (59, 24, '1 adet'), (59, 14, '2 adet'), (59, 33, '2 adet'), (59, 44, '300 ml'), (59, 41, '200 gr'), (59, 28, '1 diş'), (59, 45, '1 çay kaşığı');
+-- Kabak Mücveri (ID: 60)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (60, 24, '2 adet'), (60, 18, '2 adet'), (60, 8, '50 gr'), (60, 29, '0.5 demet'), (60, 31, '0.5 demet'), (60, 45, '1 çay kaşığı'), (60, 46, '0.5 çay kaşığı'), (60, 44, '100 ml');
+-- Güllaç (ID: 61)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (61, 43, '1000 ml'), (61, 56, '200 gr'), (61, 55, '100 gr');
+-- Trileçe (ID: 62)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (62, 8, '150 gr'), (62, 18, '4 adet'), (62, 56, '150 gr'), (62, 43, '500 ml'), (62, 69, '100 ml'), (62, 56, '100 gr');
+-- Profiterol (ID: 63)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (63, 8, '100 gr'), (63, 18, '3 adet'), (63, 64, '150 ml'), (63, 44, '50 ml'), (63, 69, '200 ml'), (63, 59, '150 gr'), (63, 43, '100 ml');
+-- Krem Karamel (ID: 64)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (64, 18, '4 adet'), (64, 43, '500 ml'), (64, 56, '150 gr'), (64, 57, '1 paket');
+-- Şambali Tatlısı (ID: 65)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (65, 36, '300 gr'), (65, 56, '250 gr'), (65, 41, '100 gr'), (65, 43, '50 ml'), (65, 56, '400 gr'), (65, 64, '500 ml'), (65, 32, '0.5 adet');
+-- Un Helvası (ID: 66)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (66, 8, '200 gr'), (66, 44, '100 ml'), (66, 56, '200 gr'), (66, 64, '300 ml');
+-- Lokma (ID: 67)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (67, 8, '250 gr'), (67, 56, '20 gr'), (67, 64, '200 ml'), (67, 45, '0.5 çay kaşığı'), (67, 56, '300 gr'), (67, 64, '400 ml'), (67, 32, '0.5 adet'), (67, 44, '300 ml');
+-- Ekmek Kadayıfı (ID: 68)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (68, 56, '400 gr'), (68, 64, '500 ml'), (68, 32, '0.5 adet'), (68, 69, '100 ml');
+-- Fındık Lahmacun (ID: 69)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (69, 8, '200 gr'), (69, 2, '150 gr'), (69, 4, '1 adet'), (69, 13, '1 adet'), (69, 14, '1 adet'), (69, 5, '0.5 yemek kaşığı'), (69, 29, '0.5 demet'), (69, 45, '1 çay kaşığı'), (69, 46, '0.5 çay kaşığı'), (69, 47, '0.5 çay kaşığı');
+-- Piyaz (ID: 70)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (70, 19, '200 gr'), (70, 4, '1 adet'), (70, 13, '2 adet'), (70, 68, '2 adet'), (70, 29, '0.5 demet'), (70, 6, '30 ml'), (70, 66, '1 yemek kaşığı'), (70, 45, '1 çay kaşığı');
+-- Yoğurtlu Semizotu Salatası (ID: 71)
+INSERT OR REPLACE INTO TarifMalzemeleri (tarifId, malzemeId, miktar) VALUES (71, 27, '300 gr'), (71, 41, '200 gr'), (71, 28, '2 diş'), (71, 6, '10 ml'), (71, 45, '0.5 çay kaşığı');
+INSERT OR REPLACE INTO KaloriOgleleri (id, ad, kaloriPer100g, varsayilanMiktar, birim) VALUES
+(1, 'Tavuk Göğsü (Haşlanmış)', 165.0, 200.0, 'gr'),
+(2, 'Haşlanmış Pirinç', 130.0, 150.0, 'gr'),
+(3, 'Kaşar Peyniri', 350.0, 50.0, 'gr'),
+(4, 'Yumurta (Büyük)', 155.0, 1.0, 'adet'),
+(5, 'Zeytinyağı', 884.0, 10.0, 'ml'),
+(6, 'Tam Buğday Ekmeği', 250.0, 50.0, 'gr'),
+(7, 'Elma', 52.0, 150.0, 'gr'),
+(8, 'Muz', 89.0, 120.0, 'gr'),
+(9, 'Brokoli (Haşlanmış)', 34.0, 100.0, 'gr'),
+(10, 'Süt (Yarım Yağlı)', 47.0, 200.0, 'ml'),
+(11, 'Yoğurt (Az Yağlı)', 59.0, 150.0, 'gr'),
+(12, 'Badem', 576.0, 20.0, 'gr'),
+(13, 'Somon Balığı (Pişmiş)', 208.0, 100.0, 'gr'),
+(14, 'Patates (Haşlanmış)', 87.0, 150.0, 'gr'),
+(15, 'Mercimek (Pişmiş)', 116.0, 100.0, 'gr'),
+(16, 'Kırmızı Et (Yağsız)', 250.0, 150.0, 'gr'),
+(17, 'Beyaz Peynir', 290.0, 50.0, 'gr'),
+(18, 'Zeytin (Siyah)', 115.0, 20.0, 'gr'),
+(19, 'Bal', 304.0, 20.0, 'gr'),
+(20, 'Fındık', 628.0, 20.0, 'gr'),
+(21, 'Ceviz', 654.0, 20.0, 'gr'),
+(22, 'Avokado', 160.0, 100.0, 'gr'),
+(23, 'Salatalık', 15.0, 100.0, 'gr'),
+(24, 'Domates', 18.0, 100.0, 'gr'),
+(25, 'Biber (Yeşil)', 20.0, 50.0, 'gr'),
+(26, 'Soğan', 40.0, 50.0, 'gr'),
+(27, 'Sarımsak', 149.0, 10.0, 'gr'),
+(28, 'Havuç', 41.0, 50.0, 'gr'),
+(29, 'Ispanak (Pişmiş)', 23.0, 100.0, 'gr'),
+(30, 'Marul', 15.0, 50.0, 'gr'),
+(31, 'Karnabahar (Haşlanmış)', 25.0, 100.0, 'gr'),
+(32, 'Bezelye (Haşlanmış)', 81.0, 100.0, 'gr'),
+(33, 'Mantar', 22.0, 50.0, 'gr'),
+(34, 'Kinoa (Pişmiş)', 120.0, 100.0, 'gr'),
+(35, 'Bulgur (Pişmiş)', 83.0, 100.0, 'gr'),
+(36, 'Nohut (Pişmiş)', 164.0, 100.0, 'gr'),
+(37, 'Fasulye (Kuru, Pişmiş)', 132.0, 100.0, 'gr'),
+(38, 'Yulaf Ezmesi', 389.0, 50.0, 'gr'),
+(39, 'Mısır Gevreği', 378.0, 30.0, 'gr'),
+(40, 'Portakal', 47.0, 150.0, 'gr'),
+(41, 'Çilek', 32.0, 100.0, 'gr'),
+(42, 'Üzüm', 69.0, 100.0, 'gr'),
+(43, 'Karpuz', 30.0, 200.0, 'gr'),
+(44, 'Kavun', 34.0, 200.0, 'gr'),
+(45, 'Şeftali', 39.0, 150.0, 'gr'),
+(46, 'Kayısı (Kuru)', 241.0, 20.0, 'gr'),
+(47, 'İncir (Kuru)', 249.0, 20.0, 'gr'),
+(48, 'Hurma', 282.0, 20.0, 'gr'),
+(49, 'Kuru Erik', 240.0, 20.0, 'gr'),
+(50, 'Siyah Çikolata (%70 Kakao)', 546.0, 30.0, 'gr'),
+(51, 'Sütlü Çikolata', 535.0, 30.0, 'gr'),
+(52, 'Dondurma (Vanilyalı)', 207.0, 100.0, 'gr'),
+(53, 'Balık Kraker', 450.0, 30.0, 'gr'),
+(54, 'Patates Cipsi', 536.0, 30.0, 'gr'),
+(55, 'Kola', 42.0, 250.0, 'ml'),
+(56, 'Portakal Suyu', 45.0, 200.0, 'ml'),
+(57, 'Kahve (Şekersiz)', 1.0, 200.0, 'ml'),
+(58, 'Çay (Şekersiz)', 1.0, 200.0, 'ml'),
+(59, 'Zencefil (Taze)', 80.0, 10.0, 'gr'),
+(60, 'Tarçın', 247.0, 5.0, 'gr'),
+(61, 'Kekik (Kuru)', 276.0, 5.0, 'gr'),
+(62, 'Kimyon', 375.0, 5.0, 'gr'),
+(63, 'Pul Biber', 318.0, 5.0, 'gr'),
+(64, 'Karabiber', 251.0, 5.0, 'gr'),
+(65, 'Tuz', 0.0, 5.0, 'gr'),
+(66, 'Sirke', 18.0, 10.0, 'ml'),
+(67, 'Nar Ekşisi', 236.0, 15.0, 'ml'),
+(68, 'Tahin', 595.0, 20.0, 'gr'),
+(69, 'Maydanoz', 36.0, 10.0, 'gr'),
+(70, 'Dereotu', 43.0, 10.0, 'gr'),
+(71, 'Nane (Taze)', 70.0, 10.0, 'gr'),
+(72, 'Kırmızı Lahana', 31.0, 100.0, 'gr'),
+(73, 'Kereviz', 42.0, 100.0, 'gr'),
+(74, 'Enginar', 47.0, 100.0, 'gr'),
+(75, 'Brokoli', 34.0, 100.0, 'gr');
+</sql><current_tab id="0"/></tab_sql></sqlb_project>
